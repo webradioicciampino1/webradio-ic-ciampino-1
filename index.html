@@ -395,10 +395,8 @@
     let previousVolume = 0.8;
     let currentTrack = '';
 
-    const streams = [
-      "https://eu8.fastcast4u.com/proxy/webradioprova?mp=/stream",
-      "http://eu8.fastcast4u.com:4796/;",
-      "https://radio.hazteunsitio.net/streams/rosario_7c1a7d"
+ const streams = [
+      "https://eu1.fastcast4u.com/proxy/webradioicciamp1?mp=/stream"
     ];
     let currentStreamIndex = 0;
 
@@ -505,7 +503,7 @@
     async function updateNowPlaying() {
       try {
         const antiCache = Date.now() + '_' + Math.random();
-        const url = `https://eu8.fastcast4u.com/rpc/webradioprova/streaminfo.get?_t=${antiCache}`;
+       const url = `https://eu1.fastcast4u.com/rpc/webradioicciamp1/streaminfo.get?_t=${antiCache}`;
 
         const response = await fetch(url, { cache: 'no-store', headers: { 'Accept': 'application/json' } });
         const data = await response.json();
